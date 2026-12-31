@@ -1,0 +1,81 @@
+{
+  "contract_version": "w01-0.2.0",
+  "product_version": "0.2.0-w1",
+  "implementation": "official",
+  "model_mode": "live",
+  "cases": [
+    {
+      "case_id": "clarification",
+      "passed": true,
+      "evidence": "artifacts/w01/evidence/clarification.json"
+    },
+    {
+      "case_id": "refund_explanation",
+      "passed": true,
+      "evidence": "artifacts/w01/evidence/refund_explanation.json"
+    },
+    {
+      "case_id": "analysis",
+      "passed": true,
+      "evidence": "artifacts/w01/evidence/analysis.json"
+    },
+    {
+      "case_id": "missing_coverage",
+      "passed": true,
+      "evidence": "artifacts/w01/evidence/missing_coverage.json"
+    },
+    {
+      "case_id": "readonly",
+      "passed": true,
+      "evidence": "artifacts/w01/evidence/readonly.json"
+    },
+    {
+      "case_id": "http_action",
+      "passed": true,
+      "evidence": "artifacts/w01/evidence/http_action.json"
+    },
+    {
+      "case_id": "idempotency",
+      "passed": true,
+      "evidence": "artifacts/w01/evidence/idempotency.json"
+    },
+    {
+      "case_id": "undo",
+      "passed": true,
+      "evidence": "artifacts/w01/evidence/undo.json"
+    },
+    {
+      "case_id": "date_text",
+      "passed": true,
+      "evidence": "artifacts/w01/evidence/date_text.json"
+    },
+    {
+      "case_id": "date_button",
+      "passed": true,
+      "evidence": "artifacts/w01/evidence/date_button.json"
+    },
+    {
+      "case_id": "reject_change",
+      "passed": true,
+      "evidence": "artifacts/w01/evidence/reject_change.json"
+    }
+  ],
+  "artifact_hashes": {
+    "artifacts/w01/evidence/clarification.json": "047aeb47eb8d5ebbd71bf66bbd17d6cd9fbc430179b26619ce9ada3184420f1b",
+    "artifacts/w01/evidence/refund_explanation.json": "2ed349ef042ccc9dc89a4e23bf0792aa2d54aabbdebf20283ba27b5fe073a586",
+    "artifacts/w01/evidence/analysis.json": "2ed349ef042ccc9dc89a4e23bf0792aa2d54aabbdebf20283ba27b5fe073a586",
+    "artifacts/w01/evidence/missing_coverage.json": "0cacb7b4082aedf100710de45bf47c109b1523cd1528bc41fdb55f2a2ce2dba5",
+    "artifacts/w01/evidence/readonly.json": "65430ef31f681a7ad486f68545a75aae56f4d5e6e3c66862508f2128eec7d34d",
+    "artifacts/w01/evidence/http_action.json": "80bba8a67230e0c114822f1448c0f685daa9f7e8cf4b612b8b87eb555745b597",
+    "artifacts/w01/evidence/idempotency.json": "d8afaf3d3487c1482d117b20a6d6c1acf517a8b4370d26d484b390b9cb2dff91",
+    "artifacts/w01/evidence/undo.json": "f013f92b5e3a2a9009bbb02736fca34e662cc1ef80c128cb0c7550be44ef6255",
+    "artifacts/w01/evidence/date_text.json": "5c365988dff95e7a47470d1eb8f091d2ff5617a1d74df89823d5e55b40926727",
+    "artifacts/w01/evidence/date_button.json": "78bdd626d9e76e57956ac371d4715d14fd74d0c823b42b2e621b15e50afb5838",
+    "artifacts/w01/evidence/reject_change.json": "011b3fce5d50f756761f4d927d4692b9a5344aee6c959bbade9c26dfeb1d8f6d",
+    "artifacts/w01/evidence/trace.jsonl": "32eea166b304a7b114599cffa482e620849b25023f27704e649fdbd1451e45b1"
+  },
+  "limits": [
+    "Synthetic sample only; Windows and target-learner trial not covered.",
+    "Model performance must be rechecked for each student model."
+  ]
+}

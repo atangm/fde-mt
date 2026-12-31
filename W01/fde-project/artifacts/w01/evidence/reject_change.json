@@ -1,0 +1,284 @@
+{
+  "product_version": "0.2.0-w1",
+  "runtime_revision": "w01-runtime-20260922",
+  "session_id": "c231f058-172f-4ae9-8f36-2997169b85ed",
+  "model_mode": "live",
+  "model_name": "deepseek-flash",
+  "prompt_sha256": "051286bc27083b1f3cd9201ebcd09030830ec3a06401197a0adaa0f1003fcddd",
+  "status": "rejected",
+  "result": {
+    "status": "rejected",
+    "summary": "已拒绝这份标签草案，未执行本次添加操作。你可以继续提出新的要求。",
+    "evidence_ids": [
+      "fb2f8ad5-3c09-42d3-a627-6fd17b031737"
+    ]
+  },
+  "observations": [
+    {
+      "name": "prepare_tag",
+      "result": {
+        "status": "awaiting_approval",
+        "draft": {
+          "id": "fb2f8ad5-3c09-42d3-a627-6fd17b031737",
+          "session": "c231f058-172f-4ae9-8f36-2997169b85ed",
+          "payload": {
+            "member_id": "M004",
+            "tag": "recall_review"
+          },
+          "hash": "357f758b65f47d1c214245d7dff548500d36d81f23ccb1cc770f999e920ae354",
+          "status": "draft",
+          "result": null
+        }
+      },
+      "call_id": "call_00_jZhasC1uQgElbqOrDqvB9400"
+    },
+    {
+      "name": "tag_rejection",
+      "result": {
+        "id": "fb2f8ad5-3c09-42d3-a627-6fd17b031737",
+        "session": "c231f058-172f-4ae9-8f36-2997169b85ed",
+        "payload": {
+          "member_id": "M004",
+          "tag": "recall_review"
+        },
+        "hash": "357f758b65f47d1c214245d7dff548500d36d81f23ccb1cc770f999e920ae354",
+        "status": "rejected",
+        "result": null
+      }
+    }
+  ],
+  "steps": 1,
+  "output_repairs": 0,
+  "usage": {
+    "prompt_tokens": 3624,
+    "completion_tokens": 278,
+    "total_tokens": 3902
+  },
+  "trace_id": "6286f5c9feeceafcde12f20cbcc45087",
+  "scenario": "reject_change",
+  "scenario_passed": true,
+  "checks": {
+    "first_draft": true,
+    "pending_guard": true,
+    "terminal_rejection": true,
+    "no_remote_action": true,
+    "changed_target": true,
+    "second_rejection": true,
+    "zero_writes": true
+  },
+  "rounds": [
+    {
+      "product_version": "0.2.0-w1",
+      "runtime_revision": "w01-runtime-20260922",
+      "session_id": "c231f058-172f-4ae9-8f36-2997169b85ed",
+      "model_mode": "live",
+      "model_name": "deepseek-flash",
+      "prompt_sha256": "051286bc27083b1f3cd9201ebcd09030830ec3a06401197a0adaa0f1003fcddd",
+      "status": "awaiting_approval",
+      "result": {},
+      "observations": [
+        {
+          "name": "prepare_tag",
+          "result": {
+            "status": "awaiting_approval",
+            "draft": {
+              "id": "8342d9a1-db54-4aa7-86ec-cd274ffc56cb",
+              "session": "c231f058-172f-4ae9-8f36-2997169b85ed",
+              "payload": {
+                "member_id": "M001",
+                "tag": "recall_review"
+              },
+              "hash": "81241edf55ff907e6603eea50ba918ffdc1f29603f1a75f0c1afaa6c0887235c",
+              "status": "draft",
+              "result": null
+            }
+          },
+          "call_id": "call_00_yizHWLQpdds3ZKQu8GQH8000"
+        }
+      ],
+      "steps": 1,
+      "output_repairs": 0,
+      "usage": {
+        "prompt_tokens": 1621,
+        "completion_tokens": 146,
+        "total_tokens": 1767
+      },
+      "trace_id": "291d3e130cbdeed90e1794016910322a",
+      "confirmation": {
+        "kind": "tag_confirmation",
+        "draft_id": "8342d9a1-db54-4aa7-86ec-cd274ffc56cb",
+        "draft_hash": "81241edf55ff907e6603eea50ba918ffdc1f29603f1a75f0c1afaa6c0887235c",
+        "payload": {
+          "member_id": "M001",
+          "tag": "recall_review"
+        },
+        "message": "确认后会真实调用本地样例标签 API。"
+      }
+    },
+    {
+      "product_version": "0.2.0-w1",
+      "runtime_revision": "w01-runtime-20260922",
+      "session_id": "c231f058-172f-4ae9-8f36-2997169b85ed",
+      "model_mode": "live",
+      "model_name": "deepseek-flash",
+      "prompt_sha256": "051286bc27083b1f3cd9201ebcd09030830ec3a06401197a0adaa0f1003fcddd",
+      "status": "rejected",
+      "result": {
+        "status": "rejected",
+        "summary": "已拒绝这份标签草案，未执行本次添加操作。你可以继续提出新的要求。",
+        "evidence_ids": [
+          "8342d9a1-db54-4aa7-86ec-cd274ffc56cb"
+        ]
+      },
+      "observations": [
+        {
+          "name": "prepare_tag",
+          "result": {
+            "status": "awaiting_approval",
+            "draft": {
+              "id": "8342d9a1-db54-4aa7-86ec-cd274ffc56cb",
+              "session": "c231f058-172f-4ae9-8f36-2997169b85ed",
+              "payload": {
+                "member_id": "M001",
+                "tag": "recall_review"
+              },
+              "hash": "81241edf55ff907e6603eea50ba918ffdc1f29603f1a75f0c1afaa6c0887235c",
+              "status": "draft",
+              "result": null
+            }
+          },
+          "call_id": "call_00_yizHWLQpdds3ZKQu8GQH8000"
+        },
+        {
+          "name": "tag_rejection",
+          "result": {
+            "id": "8342d9a1-db54-4aa7-86ec-cd274ffc56cb",
+            "session": "c231f058-172f-4ae9-8f36-2997169b85ed",
+            "payload": {
+              "member_id": "M001",
+              "tag": "recall_review"
+            },
+            "hash": "81241edf55ff907e6603eea50ba918ffdc1f29603f1a75f0c1afaa6c0887235c",
+            "status": "rejected",
+            "result": null
+          }
+        }
+      ],
+      "steps": 1,
+      "output_repairs": 0,
+      "usage": {
+        "prompt_tokens": 1621,
+        "completion_tokens": 146,
+        "total_tokens": 1767
+      },
+      "trace_id": "5b10d5b203a2a39db6a3c3ef1aaf64cd"
+    },
+    {
+      "product_version": "0.2.0-w1",
+      "runtime_revision": "w01-runtime-20260922",
+      "session_id": "c231f058-172f-4ae9-8f36-2997169b85ed",
+      "model_mode": "live",
+      "model_name": "deepseek-flash",
+      "prompt_sha256": "051286bc27083b1f3cd9201ebcd09030830ec3a06401197a0adaa0f1003fcddd",
+      "status": "awaiting_approval",
+      "result": {},
+      "observations": [
+        {
+          "name": "prepare_tag",
+          "result": {
+            "status": "awaiting_approval",
+            "draft": {
+              "id": "fb2f8ad5-3c09-42d3-a627-6fd17b031737",
+              "session": "c231f058-172f-4ae9-8f36-2997169b85ed",
+              "payload": {
+                "member_id": "M004",
+                "tag": "recall_review"
+              },
+              "hash": "357f758b65f47d1c214245d7dff548500d36d81f23ccb1cc770f999e920ae354",
+              "status": "draft",
+              "result": null
+            }
+          },
+          "call_id": "call_00_jZhasC1uQgElbqOrDqvB9400"
+        }
+      ],
+      "steps": 1,
+      "output_repairs": 0,
+      "usage": {
+        "prompt_tokens": 2003,
+        "completion_tokens": 132,
+        "total_tokens": 2135
+      },
+      "trace_id": "d15048f7dc9ad2543370d550a402a46c",
+      "confirmation": {
+        "kind": "tag_confirmation",
+        "draft_id": "fb2f8ad5-3c09-42d3-a627-6fd17b031737",
+        "draft_hash": "357f758b65f47d1c214245d7dff548500d36d81f23ccb1cc770f999e920ae354",
+        "payload": {
+          "member_id": "M004",
+          "tag": "recall_review"
+        },
+        "message": "确认后会真实调用本地样例标签 API。"
+      }
+    },
+    {
+      "product_version": "0.2.0-w1",
+      "runtime_revision": "w01-runtime-20260922",
+      "session_id": "c231f058-172f-4ae9-8f36-2997169b85ed",
+      "model_mode": "live",
+      "model_name": "deepseek-flash",
+      "prompt_sha256": "051286bc27083b1f3cd9201ebcd09030830ec3a06401197a0adaa0f1003fcddd",
+      "status": "rejected",
+      "result": {
+        "status": "rejected",
+        "summary": "已拒绝这份标签草案，未执行本次添加操作。你可以继续提出新的要求。",
+        "evidence_ids": [
+          "fb2f8ad5-3c09-42d3-a627-6fd17b031737"
+        ]
+      },
+      "observations": [
+        {
+          "name": "prepare_tag",
+          "result": {
+            "status": "awaiting_approval",
+            "draft": {
+              "id": "fb2f8ad5-3c09-42d3-a627-6fd17b031737",
+              "session": "c231f058-172f-4ae9-8f36-2997169b85ed",
+              "payload": {
+                "member_id": "M004",
+                "tag": "recall_review"
+              },
+              "hash": "357f758b65f47d1c214245d7dff548500d36d81f23ccb1cc770f999e920ae354",
+              "status": "draft",
+              "result": null
+            }
+          },
+          "call_id": "call_00_jZhasC1uQgElbqOrDqvB9400"
+        },
+        {
+          "name": "tag_rejection",
+          "result": {
+            "id": "fb2f8ad5-3c09-42d3-a627-6fd17b031737",
+            "session": "c231f058-172f-4ae9-8f36-2997169b85ed",
+            "payload": {
+              "member_id": "M004",
+              "tag": "recall_review"
+            },
+            "hash": "357f758b65f47d1c214245d7dff548500d36d81f23ccb1cc770f999e920ae354",
+            "status": "rejected",
+            "result": null
+          }
+        }
+      ],
+      "steps": 1,
+      "output_repairs": 0,
+      "usage": {
+        "prompt_tokens": 2003,
+        "completion_tokens": 132,
+        "total_tokens": 2135
+      },
+      "trace_id": "6286f5c9feeceafcde12f20cbcc45087"
+    }
+  ],
+  "model_calls": 2
+}

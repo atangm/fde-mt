@@ -1,0 +1,96 @@
+{
+  "product_version": "0.2.0-w1",
+  "runtime_revision": "w01-runtime-20260922",
+  "session_id": "e985c03e-3696-4394-a067-b4e80cd51bf5",
+  "model_mode": "live",
+  "model_name": "deepseek-flash",
+  "prompt_sha256": "051286bc27083b1f3cd9201ebcd09030830ec3a06401197a0adaa0f1003fcddd",
+  "status": "completed",
+  "result": {
+    "status": "completed",
+    "summary": "已根据系统核验结果确认：样例会员 M001 的 recall_review 标签动作在人工确认后已执行成功，标签处于生效状态（label_active=true，label_version=1）。",
+    "recommendations": [],
+    "evidence_ids": [
+      "285910fb-e083-44d6-90bb-c0c1fdd18207"
+    ],
+    "limitations": [
+      "该结果为样例环境中的标签动作状态，仅涉及会员 M001 的 recall_review 标签。",
+      "如需调整或撤销，请通过受控人工入口操作。"
+    ]
+  },
+  "observations": [
+    {
+      "name": "prepare_tag",
+      "result": {
+        "status": "awaiting_approval",
+        "draft": {
+          "id": "285910fb-e083-44d6-90bb-c0c1fdd18207",
+          "session": "e985c03e-3696-4394-a067-b4e80cd51bf5",
+          "payload": {
+            "member_id": "M001",
+            "tag": "recall_review"
+          },
+          "hash": "9691182b621eb41a4ad86daaea305a2ca6737a7534ad92cce500fff516eaf95d",
+          "status": "draft",
+          "result": null
+        }
+      },
+      "call_id": "call_00_2HHRrisODX2V9BKKX6pW3908"
+    },
+    {
+      "name": "tag_execution",
+      "result": {
+        "id": "285910fb-e083-44d6-90bb-c0c1fdd18207",
+        "session": "e985c03e-3696-4394-a067-b4e80cd51bf5",
+        "payload": {
+          "member_id": "M001",
+          "tag": "recall_review"
+        },
+        "hash": "9691182b621eb41a4ad86daaea305a2ca6737a7534ad92cce500fff516eaf95d",
+        "status": "applied",
+        "result": {
+          "action_id": "285910fb-e083-44d6-90bb-c0c1fdd18207",
+          "status": "applied",
+          "payload": {
+            "member_id": "M001",
+            "tag": "recall_review"
+          },
+          "label_active": true,
+          "label_version": 1
+        }
+      }
+    },
+    {
+      "name": "query_tag",
+      "result": {
+        "id": "285910fb-e083-44d6-90bb-c0c1fdd18207",
+        "session": "e985c03e-3696-4394-a067-b4e80cd51bf5",
+        "payload": {
+          "member_id": "M001",
+          "tag": "recall_review"
+        },
+        "hash": "9691182b621eb41a4ad86daaea305a2ca6737a7534ad92cce500fff516eaf95d",
+        "status": "applied",
+        "result": {
+          "action_id": "285910fb-e083-44d6-90bb-c0c1fdd18207",
+          "status": "applied",
+          "payload": {
+            "member_id": "M001",
+            "tag": "recall_review"
+          },
+          "label_active": true,
+          "label_version": 1
+        }
+      },
+      "call_id": "call_00_LOsacHFeu78h4KVzMgD44074"
+    }
+  ],
+  "steps": 3,
+  "output_repairs": 0,
+  "usage": {
+    "prompt_tokens": 6157,
+    "completion_tokens": 414,
+    "total_tokens": 6571
+  },
+  "trace_id": "c64ece74853d2699dba0364937025267"
+}

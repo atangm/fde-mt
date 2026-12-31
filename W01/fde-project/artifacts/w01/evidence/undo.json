@@ -1,0 +1,20 @@
+{
+  "id": "285910fb-e083-44d6-90bb-c0c1fdd18207",
+  "session": "e985c03e-3696-4394-a067-b4e80cd51bf5",
+  "payload": {
+    "member_id": "M001",
+    "tag": "recall_review"
+  },
+  "hash": "9691182b621eb41a4ad86daaea305a2ca6737a7534ad92cce500fff516eaf95d",
+  "status": "undone",
+  "result": {
+    "action_id": "285910fb-e083-44d6-90bb-c0c1fdd18207",
+    "status": "undone",
+    "payload": {
+      "member_id": "M001",
+      "tag": "recall_review"
+    },
+    "label_active": false,
+    "label_version": 2
+  }
+}
